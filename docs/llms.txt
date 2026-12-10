@@ -1,0 +1,42 @@
+# Shazwan Norisham
+
+> Shazwan Norisham designs and builds clean, modern websites for SMEs, brands and growing businesses in Kuala Lumpur, Johor Bahru and beyond.
+
+Email: zebwan00@gmail.com
+
+## Case studies
+- [AKSB Global](https://zebwan.github.io/shazwanportfolio/case/aksb/): Five scopes, one company, a site that shows the size of the work.
+- [Bungkus Production](https://zebwan.github.io/shazwanportfolio/case/bungkus/): Film, social and web under one roof, without feeling like two businesses.
+- [9NERS Studio](https://zebwan.github.io/shazwanportfolio/case/niners/): Services first, a WhatsApp button on every package.
+- [Motosaka](https://zebwan.github.io/shazwanportfolio/case/motosaka/): One long page in black and white.
+- [Nelfar Zulkifli](https://zebwan.github.io/shazwanportfolio/case/nelfar/): A track record you can read in a minute.
+
+## All work
+- [AKSB Global](https://zebwan.github.io/shazwanportfolio/story/aksb/): Corporate website, 2026. https://aksbglobal.com
+- [Bungkus Production](https://zebwan.github.io/shazwanportfolio/story/bungkus/): Studio website, 2026. https://bungkusproduction.my
+- [9NERS Studio](https://zebwan.github.io/shazwanportfolio/story/niners/): Business website, 2026. https://9nersstudio.com
+- [Motosaka](https://zebwan.github.io/shazwanportfolio/story/motosaka/): Business website, 2026. https://motosakadetailing.com
+- [Nelfar Zulkifli](https://zebwan.github.io/shazwanportfolio/story/nelfar/): Personal website, 2026. https://nelfarzulkifli.com
+- [Weekend Crumbs](https://zebwan.github.io/shazwanportfolio/story/weekend-crumbs/): Bakery concept, 2026. https://zebwan.github.io/weekendcrumbs/
+- [Din's Smash Burgers](https://zebwan.github.io/shazwanportfolio/story/dins/): Burger shop concept, 2026. https://zebwan.github.io/dins-crave/
+- [Half Past Nine](https://zebwan.github.io/shazwanportfolio/story/half-past-nine/): Café concept, 2026. https://zebwan.github.io/halfpastnine/
+- [Fluffed Café](https://zebwan.github.io/shazwanportfolio/story/fluffed/): Cake ordering concept, 2026. https://zebwan.github.io/fluffed-cafe/
+- [Embun](https://zebwan.github.io/shazwanportfolio/story/embun/): Skincare store concept, 2026. https://zebwan.github.io/embun/
+- [TatzMy Studio](https://zebwan.github.io/shazwanportfolio/story/tatzmy/): Tattoo studio concept, 2026. https://zebwan.github.io/tatzmy/
+- [Chup Studio](https://zebwan.github.io/shazwanportfolio/story/chup/): Fashion house concept, 2026. https://zebwan.github.io/chup/
+- [Imagify](https://zebwan.github.io/shazwanportfolio/story/imagify/): Visual studio concept, 2026. https://zebwan.github.io/imagify/
+- [Seri Ampuan](https://zebwan.github.io/shazwanportfolio/story/seri-ampuan/): Residence concept, 2026. https://zebwan.github.io/seri-ampuan/
+- [Meranti Works](https://zebwan.github.io/shazwanportfolio/story/meranti-works/): Contractor concept, 2026. https://zebwan.github.io/meranti-works/
+- [Grid](https://zebwan.github.io/shazwanportfolio/story/grid/): Code experiment, 2026. /shazwanportfolio/lab/#grid
+- [Line Type](https://zebwan.github.io/shazwanportfolio/story/line-type/): Code experiment, 2026. /shazwanportfolio/lab/#line-type
+- [ASCII](https://zebwan.github.io/shazwanportfolio/story/ascii/): Code experiment, 2026. /shazwanportfolio/lab/#ascii
+- [Murmuration](https://zebwan.github.io/shazwanportfolio/story/murmuration/): Code experiment, 2026. /shazwanportfolio/lab/#murmuration
+- [Particles](https://zebwan.github.io/shazwanportfolio/story/particles/): Code experiment, 2026. /shazwanportfolio/lab/#particles
+- [Click Particles](https://zebwan.github.io/shazwanportfolio/story/click-particles/): Code experiment, 2026. /shazwanportfolio/lab/#click-particles
+- [Draw](https://zebwan.github.io/shazwanportfolio/story/draw/): Code experiment, 2026. /shazwanportfolio/lab/#draw
+
+## Rates
+- Landing page: RM 1,200
+- Website, up to 6 pages: RM 2,400
+- Website, up to 10 pages: RM 3,000
+- More than 10 pages: Custom quote

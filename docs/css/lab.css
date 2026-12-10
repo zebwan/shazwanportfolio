@@ -1,0 +1,162 @@
+/* Lab: the footer's Lab box (.lab), live experiments elsewhere (.lab-mount), and the /lab page (.labpage, .lp-*).
+   Tokens come from site.css; the fallbacks here only keep the Lab readable if a token is missing. */
+
+/* The experiments keep the theme's own colours wherever the footer sits (About tints the page; the box does not
+   follow it): the values are taken at :root and pinned inside the box and the Lab page. */
+:root {
+  --lab-bg: var(--bg, #FFFCF2); --lab-fg: var(--fg, #252422);
+  --lab-muted: var(--muted, rgba(37, 36, 34, .5)); --lab-rule: var(--rule, rgba(37, 36, 34, .14));
+  --lab-glass: var(--glass-bg, rgba(255, 252, 242, .5));
+}
+.lab, .lp { --bg: var(--lab-bg); --fg: var(--lab-fg); --muted: var(--lab-muted); --rule: var(--lab-rule); --glass-bg: var(--lab-glass); }
+/* the controls use --ui-*: the page colours, or the other way round over an inverted experiment (Grid, flipped) */
+.lab, .lp, .lab-mount { --ui-bg: var(--bg); --ui-fg: var(--fg); --ui-muted: var(--muted); --ui-rule: var(--rule); --ui-glass: var(--glass-bg); }
+.lab.inv, .lp.inv, .lab-mount.inv {
+  --ui-bg: var(--fg); --ui-fg: var(--bg);
+  --ui-muted: color-mix(in srgb, var(--bg) 62%, transparent); --ui-rule: color-mix(in srgb, var(--bg) 25%, transparent);
+  --ui-glass: color-mix(in srgb, var(--fg) 50%, transparent);
+}
+
+/* ---------- the footer box ---------- */
+.lab { position: relative; height: 100vh; height: 100svh; background: var(--bg); color: var(--fg); overflow: hidden; touch-action: pan-y; contain: layout paint; }
+/* the box rebuilds its panel on Shuffle: never let it be the scroll anchor, or the page jumps */
+.lab, .lab * { overflow-anchor: none; }
+.lab canvas, .lab-mount canvas, .lp-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.lab canvas, .lab-ascii, .lab-mount canvas, .lp-canvas { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.lab canvas[hidden], .lab-mount canvas[hidden], .lp canvas[hidden], .lab-ascii[hidden] { display: none; }
+.lab-ascii { position: absolute; inset: 0; margin: 0; background: var(--bg); color: var(--fg); font: 10px/10px var(--font); white-space: pre; text-align: center; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+
+/* phones: a quick swipe scrolls the page; hold still and the box takes the finger until it lifts.
+   The ring grows under the finger while it holds, then lets go once the box has it. */
+.lab-ring { position: absolute; z-index: 2; left: 0; top: 0; width: 56px; height: 56px; margin: -28px 0 0 -28px; border: 1.5px solid var(--ui-fg); border-radius: 50%; box-sizing: border-box; pointer-events: none; opacity: 0; scale: .3; transition: opacity .15s ease, scale 0s .15s; }
+.lab.holding .lab-ring { opacity: 1; scale: 1; transition: scale .26s cubic-bezier(.2, .7, .3, 1), opacity .12s; }
+.lab.held .lab-ring { opacity: 0; scale: 1.4; transition: scale .3s ease-out, opacity .3s ease-out; }
+
+/* Shuffle (right) and All experiments (left): one pill style, under where the header rests */
+.lab-shuffle, .lab-all { position: absolute; top: 64px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; height: 28px; box-sizing: border-box; margin: 0; padding: 0 12px; border: 0; border-radius: 999px; font: 12px/1 var(--font); color: var(--ui-fg); background: var(--ui-bg); text-decoration: none; white-space: nowrap; cursor: pointer; transition: opacity .2s ease, color .3s ease, background-color .3s ease; }
+.lab-shuffle { right: 12px; }
+.lab-all { left: 12px; }
+.lab-shuffle:hover, .lab-all:hover { opacity: .6; }
+
+/* ---------- the control panel (box, Lab page, a mount with ui: true): glass, bottom right ---------- */
+.lab-ui { position: absolute; right: 16px; bottom: 16px; z-index: 3; box-sizing: border-box; width: 248px; padding: 14px 16px; border-radius: var(--radius-control, 16px); overflow: hidden;
+  background: var(--ui-glass); -webkit-backdrop-filter: blur(var(--btn-blur, 20px)); backdrop-filter: blur(var(--btn-blur, 20px));
+  font: 400 12px/1.3 var(--font); color: var(--ui-fg); display: grid; cursor: default; touch-action: manipulation; transition: color .3s ease, background-color .3s ease; }
+.lab-ui:empty { display: none; }
+.lab-ui-hd { display: grid; width: 100%; grid-template-columns: 1fr auto; gap: 2px 8px; margin: 0; padding: 0; text-align: left; font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+.lab-ui-hd b { grid-column: 1; grid-row: 1; font-weight: 500; font-size: 14px; }
+.lab-ui-hd span { grid-column: 1 / -1; grid-row: 2; color: var(--ui-muted); }
+.lab-ui-hd i { grid-column: 2; grid-row: 1; font-style: normal; position: relative; width: 10px; height: 10px; align-self: center; }
+/* − turns into + as the panel folds */
+.lab-ui-hd i::before, .lab-ui-hd i::after { content: ""; position: absolute; left: 1px; right: 1px; top: 50%; height: 1px; margin-top: -.5px; background: currentColor; transition: rotate .35s cubic-bezier(.2, .8, .2, 1); }
+.lab-ui-hd i::after { rotate: 0deg; }
+.lab-ui.min .lab-ui-hd i::after { rotate: 90deg; }
+/* the rows fold away to nothing: open and close tuned apart (opening eases out, closing is quicker) */
+.lab-ui-body { display: grid; grid-template-rows: 1fr; opacity: 1; transition: grid-template-rows .42s cubic-bezier(.2, .8, .2, 1), opacity .3s ease .08s; }
+.lab-ui.min .lab-ui-body { grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .3s cubic-bezier(.5, 0, .75, 0), opacity .14s ease; }
+.lab-ui-in { min-height: 0; overflow: hidden; display: grid; gap: 10px; padding: 0 2px; margin: 0 -2px; }
+/* the space above the rows lives inside the fold, so a folded panel is just its heading */
+.lab-ui-in > :first-child { margin-top: 10px; }
+.lab-ui-in > :last-child { margin-bottom: 2px; }
+.lab-ui.min .lab-ui-in { visibility: hidden; transition: visibility 0s .3s; }
+.lab-ui-row { display: grid; grid-template-columns: 1fr 34px; grid-template-areas: "n n" "r o"; align-items: center; column-gap: 8px; row-gap: 4px; }
+.lab-ui-row > span { grid-area: n; color: var(--ui-muted); }
+.lab-ui-row input[type=range] { grid-area: r; width: 100%; margin: 0; accent-color: var(--ui-fg); }
+.lab-ui-row output { grid-area: o; text-align: right; font-variant-numeric: tabular-nums; }
+.lab-ui-row.is-toggle { grid-template-columns: 1fr auto; grid-template-areas: "n t"; }
+.lab-ui-row.is-toggle input { grid-area: t; margin: 0; accent-color: var(--ui-fg); width: 16px; height: 16px; }
+.lab-ui-row.is-text { grid-template-columns: 1fr; grid-template-areas: "n" "t"; }
+.lab-ui-row textarea { grid-area: t; display: block; width: 100%; box-sizing: border-box; margin: 0; resize: none; font: 14px/1.25 var(--font); color: var(--ui-fg); background: var(--ui-bg); border: 1px solid var(--ui-rule); border-radius: 8px; padding: 6px 8px; outline: none; transition: border-color .2s ease; }
+.lab-ui-row textarea:focus { border-color: var(--ui-fg); }
+.lab-ui-btn { justify-self: start; margin: 0; font: inherit; color: inherit; background: none; border: 1px solid currentColor; border-radius: 88px; padding: 4px 12px; cursor: pointer; transition: opacity .2s ease; }
+.lab-ui-btn:hover { opacity: .6; }
+@media (max-width: 760px) {
+  .lab-ui { left: 16px; right: 16px; width: auto; padding: 12px 14px; }
+  .lab-ui-in { gap: 8px; }
+  .lab-ui-in > :first-child { margin-top: 8px; }
+  .lab-ui-row textarea { font-size: 16px; }   /* no zoom on focus */
+  .lab-shuffle, .lab-all { top: 96px; }       /* under the two-row header */
+}
+
+/* ---------- a live experiment in any element (a story's lab slide) ---------- */
+.lab-mount { position: relative; width: 100%; height: 100%; overflow: hidden; background: var(--bg); color: var(--fg); contain: layout paint; }
+
+/* ---------- the Lab page: one experiment full screen, the header over it ---------- */
+html:has(> body.labpage), body.labpage { height: 100%; overflow: hidden; }
+body.labpage { margin: 0; background-color: var(--lab-bg); transition: background-color .7s ease; }
+/* arriving from the site: start at its colour (set by the page's first script), then ease to ours */
+html.carry body.labpage { background-color: var(--carry); transition: none; }
+.lp { position: fixed; inset: 0; z-index: 1; overflow: hidden; color: var(--fg); touch-action: none; --top: 62px; --lp-m: 13px; }
+.lp-canvas, .lp-ascii { opacity: 0; transition: opacity .5s ease; }
+.lp.ready .lp-canvas, .lp.ready .lp-ascii { opacity: 1; }
+.lp-ui { bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+
+/* two glass pills under the header: the list of experiments and the card for the running one.
+   With a mouse they open on hover; a tap opens them on a touch screen. */
+.lp-pills { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
+.lp-pill { position: absolute; box-sizing: border-box; margin: 0; display: flex; gap: 12px; align-items: center; padding: 8px 16px; border: 0; border-radius: 10px;
+  background: var(--ui-glass); -webkit-backdrop-filter: blur(var(--btn-blur, 20px)); backdrop-filter: blur(var(--btn-blur, 20px));
+  font: 400 14px/17px var(--font); color: var(--ui-fg); text-align: left; white-space: nowrap; pointer-events: auto;
+  transition: opacity .35s ease, color .3s ease, background-color .3s ease; }
+button.lp-pill { cursor: pointer; }
+.lp-pill .n { color: var(--ui-muted); font-variant-numeric: tabular-nums; min-width: 1.2em; }
+.lp-choose { left: var(--lp-m); top: var(--top); }
+.lp-choose .n { color: var(--ui-fg); }
+.lp-list { position: absolute; left: var(--lp-m); top: calc(var(--top) + 33px); margin: 0; padding: 4px 0 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+  max-height: calc(100vh - var(--top) - 109px); max-height: calc(100dvh - var(--top) - 109px); overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain; touch-action: pan-y; pointer-events: none; }
+.lp-list::-webkit-scrollbar { display: none; }
+.lp-list.open { pointer-events: auto; }
+.lp-list .lp-pill { position: relative; flex: none; opacity: 0; transform: translateY(-6px); pointer-events: none;
+  transition: opacity .25s ease, transform .3s ease, color .3s ease, background-color .3s ease; transition-delay: calc((var(--n, 7) - 1 - var(--i, 0)) * 8ms); }
+.lp-list.open .lp-pill { opacity: 1; transform: none; pointer-events: auto; transition-delay: calc(var(--i, 0) * 14ms); }
+.lp-list.open .lp-pill:hover { opacity: .6; transition-delay: 0s; }
+.lp-list.open .lp-pill[aria-current="true"] { opacity: .2; cursor: default; }
+
+.lp-info { left: calc(16.667% + 13.83px); top: var(--top); display: block; max-width: calc(100vw - 16.667% - 40px); transition: padding-bottom .35s var(--ease, cubic-bezier(1, 0, 0, 1)), opacity .35s ease, color .3s ease, background-color .3s ease; }
+.lp-info.open { padding-bottom: 16px; }
+.lp-info-hd { display: flex; gap: 13px; align-items: flex-start; margin: 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; white-space: nowrap; text-align: left; cursor: pointer; }
+.lp-info-hd i, .lp-body > i { font-style: normal; color: var(--ui-muted); }
+.lp-info-hd i::before { content: "↓"; }
+.lp-info.open .lp-info-hd i::before { content: "↑"; }
+/* the text folds away to nothing and the pill keeps its line; opening widens it first, closing folds first */
+.lp-fold { display: grid; grid-template-rows: 0fr; width: 0; max-width: 100%; transition: grid-template-rows .3s var(--ease, cubic-bezier(1, 0, 0, 1)), width .3s var(--ease, cubic-bezier(1, 0, 0, 1)) .22s; }
+.lp-info.open .lp-fold { grid-template-rows: 1fr; width: 521px; transition: width .35s var(--ease, cubic-bezier(1, 0, 0, 1)), grid-template-rows .35s var(--ease, cubic-bezier(1, 0, 0, 1)) .05s; }
+.lp-fold > div { overflow: hidden; min-height: 0; }
+.lp-body { display: flex; gap: 13px; align-items: flex-start; padding-top: 24px; opacity: 0; white-space: normal; transition: opacity .2s ease; }
+.lp-info.open .lp-body { opacity: 1; transition: opacity .3s ease .12s; }
+.lp-tx p { margin: 0; }
+.lp-tx .lp-hint { margin-top: 1.2em; color: var(--ui-muted); }
+.lp-x { position: absolute; top: 0; right: 4px; display: none; margin: 0; padding: 8px 12px; border: 0; background: none; font: inherit; color: var(--ui-fg); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .2s ease, visibility 0s .2s; }
+.lp-x:hover { opacity: .6; }
+
+/* H leaves the experiment alone on screen */
+.labpage .site-head { transition: opacity .35s ease; }
+.labpage.bare .site-head, .labpage.bare .lp-pill, .labpage.bare .lp-ui { opacity: 0 !important; pointer-events: none !important; }
+.labpage.bare .site-head * { pointer-events: none !important; }
+
+/* leaving for the site: everything but the header fades out, then the next page loads */
+html.leaving body.labpage > :not(.site-head) { opacity: 0 !important; transition: opacity .35s ease !important; pointer-events: none; }
+:where(.labpage .site-head) a[aria-current="page"] { text-decoration: underline; text-underline-offset: 3px; }
+/* as on the reference Lab page: no view is "on" here, so List / Grid / 3D keep full strength */
+body.labpage .menu.at-7 .nav-link:not([aria-pressed="true"]) { color: var(--c-white, #fff); }
+
+/* phones: the info pill sits under "Choose experiment", on the right, and opens leftwards with an × */
+@media (max-width: 760px) {
+  .lp { --top: calc(env(safe-area-inset-top, 0px) + 78px); }
+  .lp-info { left: auto; right: var(--lp-m); top: calc(var(--top) + 38px); max-width: calc(100vw - 2 * var(--lp-m)); }
+  .lp-info.open .lp-fold { width: calc(100vw - 2 * var(--lp-m) - 32px); }
+  .lp-info-hd .lp-n, .lp-info-hd .lp-sep { display: none; }
+  .lp-info.open .lp-info-hd { padding-right: 24px; }
+  .lp-x { display: block; }
+  .lp-info.open .lp-x { opacity: 1; visibility: visible; transition: opacity .25s ease .1s, visibility 0s; }
+  .lp-list { max-height: calc(100vh - var(--top) - 113px); max-height: calc(100dvh - var(--top) - 113px); }
+}
+
+/* the site's cursor, if site.css has not styled it (no specificity: site.css wins) */
+:where(.labpage .cursor) { position: fixed; left: 0; top: 0; z-index: 300; height: 40px; width: 40px; display: flex; align-items: center; justify-content: center; background: rgba(37, 36, 34, .3); -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); color: #fff; font: 400 var(--fs-detail, 14px)/1 var(--font); white-space: nowrap; overflow: hidden; pointer-events: none; opacity: 0; transition: width .3s ease, opacity .2s ease; will-change: transform; }
+:where(.labpage .cursor.on) { opacity: 1; }
+@media (hover: none), (pointer: coarse) { :where(.labpage .cursor) { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .lab-ring, .lab-ui, .lab-ui-body, .lab-ui-hd i::after, .lp-canvas, .lp-ascii, .lp-pill, .lp-list .lp-pill, .lp-fold, .lp-body, .lp-x, body.labpage, .labpage .site-head { transition: none !important; }
+}

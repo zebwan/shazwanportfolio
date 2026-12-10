@@ -1,0 +1,57 @@
+/* Shazwan Norisham: the stage. The Grid and 3D views; everything inside #stage, plus body.bare during transitions.
+   Tokens come from site.css (:root). */
+
+#stage { position: fixed; inset: 0; overflow: hidden; touch-action: none; visibility: hidden; pointer-events: none;
+  user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+body[data-view="grid"] #stage, body[data-view="sphere"] #stage { visibility: visible; pointer-events: auto; }
+/* only the view on show draws its parts */
+#stage:not(.is-grid) .world, #stage:not(.is-grid) .marks, #stage:not(.is-grid) .infos, #stage:not(.is-grid) .intro { display: none; }
+#stage:not(.is-sphere) .sph { display: none; }
+
+/* ---------- Grid ---------- */
+/* flat on purpose: each card carries its own perspective (the bowl and the hover tilt), so no shared 3D space can
+   swallow half a tilted card or its clicks */
+#stage .world { position: absolute; inset: 0; }
+#stage .card { position: absolute; left: 0; top: 0; width: 640px; height: 400px; transform-origin: 0 0; will-change: transform;
+  cursor: pointer; overflow: hidden; border-radius: 12px; clip-path: inset(0 round 12px); background: var(--c-ink); outline: none; }
+#stage .card > img, #stage .card > video, #stage .card > canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  display: block; opacity: 0; transition: opacity .5s ease; pointer-events: none; -webkit-user-drag: none; }
+#stage .card > .in { opacity: 1; }
+/* bare black: while the wall comes in or goes out (body.bare), and while it moves fast (.fast) */
+body.bare #stage .card > *, #stage.fast .card > * { opacity: 0; transition-duration: .2s; }
+
+/* plus marks on the gap lines, and under every card its name, year and tags */
+#stage .marks, #stage .infos { position: absolute; inset: 0; pointer-events: none; transition: opacity .5s ease; }
+body.bare #stage .marks, body.bare #stage .infos { opacity: 0; transition-duration: .2s; }
+#stage .pl { position: absolute; left: 0; top: 0; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; }
+#stage .pl::before, #stage .pl::after { content: ""; position: absolute; background: var(--fg); }
+#stage .pl::before { left: 4px; top: 0; width: 1px; height: 9px; }
+#stage .pl::after { left: 0; top: 4px; width: 9px; height: 1px; }
+#stage .info { position: absolute; left: 0; top: 0; height: 90px; display: grid; align-content: start; gap: 10px; padding: 12px 0 0;
+  font-size: var(--fs-detail); line-height: 1; color: var(--fg); transform-origin: 0 0; cursor: pointer; pointer-events: auto; }
+#stage .info .row { display: flex; justify-content: space-between; gap: 12px; padding: 0 2px; min-width: 0; }
+#stage .info .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+#stage .info .yr { flex: none; font-variant-numeric: tabular-nums; }
+#stage .info .yr::before { content: "■"; font-size: .9em; margin-right: .4em; }
+#stage .info .tags { display: flex; flex-wrap: wrap; gap: 4px; max-height: 52px; overflow: hidden; }   /* two rows of pills at most */
+#stage .info .tags span { border: 1px solid var(--muted); border-radius: 999px; padding: 2px 8px 3px; font-size: 11px; line-height: normal; white-space: nowrap; }
+/* on a phone the cards (and their info) are scaled up, so the pills start smaller */
+@media (max-width: 760px) { #stage .info .tags { gap: 3px; } #stage .info .tags span { font-size: 8px; padding: 1.5px 6px 2px; border-width: .6px; } }
+
+/* the opening: a black panel the size of the screen with a card-shaped window, closing down to one card */
+#stage .intro { position: absolute; left: 0; top: 0; z-index: 4; background: var(--c-ink); border-radius: 12px; visibility: hidden; pointer-events: none; }
+#stage .intro i { position: absolute; left: 0; top: 0; background: var(--bg); border-radius: 8px; }
+
+/* the lens: a fade into the page colour under the header and a light vignette. It lies over the marks and info
+   blocks; the cards ride above it. */
+#stage .lens { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .5s ease;
+  background:
+    linear-gradient(var(--bg) 0, var(--bg) 46px, color-mix(in srgb, var(--bg) 0%, transparent) 120px),
+    radial-gradient(64% 70% at 50% 55%, transparent 55%, color-mix(in srgb, var(--bg) 55%, transparent) 100%); }
+#stage.is-grid .lens { opacity: 1; }
+#stage .labels { position: absolute; inset: 0; pointer-events: none; }
+
+/* ---------- 3D ---------- */
+/* no fade: the entrance and exit do the work */
+#stage .sph { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+#stage .sph-vids { position: absolute; left: 0; top: 0; width: 2px; height: 2px; overflow: hidden; opacity: .01; pointer-events: none; }

@@ -1,0 +1,6 @@
+# the reference study (another studio's code and media): never commit
+_teardown/
+# capture and test scratch
+_build/
+.DS_Store
+__pycache__/

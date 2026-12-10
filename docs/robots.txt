@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zebwan.github.io/shazwanportfolio/sitemap.xml
