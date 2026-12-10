@@ -1,6 +1,6 @@
 // Made by build/build.py from build/content.py. Edit that, not this.
 window.SITE = {
- "base": "/shazwanportfolio/",
+ "base": "/",
  "email": "zebwan00@gmail.com",
  "site": {
   "name": "Shazwan Norisham",
@@ -90,41 +90,41 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/aksb/p1.jpg",
-     "sm": "/shazwanportfolio/media/aksb/p1-s.jpg"
+     "src": "/media/aksb/p1.jpg",
+     "sm": "/media/aksb/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/aksb/film.mp4",
-     "poster": "/shazwanportfolio/media/aksb/film.jpg"
+     "src": "/media/aksb/film.mp4",
+     "poster": "/media/aksb/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/aksb/p2.jpg",
-     "sm": "/shazwanportfolio/media/aksb/p2-s.jpg"
+     "src": "/media/aksb/p2.jpg",
+     "sm": "/media/aksb/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/aksb/p3.jpg",
-     "sm": "/shazwanportfolio/media/aksb/p3-s.jpg"
+     "src": "/media/aksb/p3.jpg",
+     "sm": "/media/aksb/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/aksb/p4.jpg",
-     "sm": "/shazwanportfolio/media/aksb/p4-s.jpg"
+     "src": "/media/aksb/p4.jpg",
+     "sm": "/media/aksb/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/aksb/p1.jpg",
-   "coverS": "/shazwanportfolio/media/aksb/p1-s.jpg",
-   "film": "/shazwanportfolio/media/aksb/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/aksb/film.jpg",
-   "dcover": "/shazwanportfolio/media/aksb/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/aksb/d1-s.jpg",
-   "dfilm": "/shazwanportfolio/media/aksb/dfilm.mp4",
-   "dfilmPoster": "/shazwanportfolio/media/aksb/dfilm.jpg"
+   "cover": "/media/aksb/p1.jpg",
+   "coverS": "/media/aksb/p1-s.jpg",
+   "film": "/media/aksb/film.mp4",
+   "filmPoster": "/media/aksb/film.jpg",
+   "dcover": "/media/aksb/d1.jpg",
+   "dcoverS": "/media/aksb/d1-s.jpg",
+   "dfilm": "/media/aksb/dfilm.mp4",
+   "dfilmPoster": "/media/aksb/dfilm.jpg"
   },
   {
    "slug": "bungkus",
@@ -154,41 +154,41 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/bungkus/p1.jpg",
-     "sm": "/shazwanportfolio/media/bungkus/p1-s.jpg"
+     "src": "/media/bungkus/p1.jpg",
+     "sm": "/media/bungkus/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/bungkus/film.mp4",
-     "poster": "/shazwanportfolio/media/bungkus/film.jpg"
+     "src": "/media/bungkus/film.mp4",
+     "poster": "/media/bungkus/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/bungkus/p2.jpg",
-     "sm": "/shazwanportfolio/media/bungkus/p2-s.jpg"
+     "src": "/media/bungkus/p2.jpg",
+     "sm": "/media/bungkus/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/bungkus/p3.jpg",
-     "sm": "/shazwanportfolio/media/bungkus/p3-s.jpg"
+     "src": "/media/bungkus/p3.jpg",
+     "sm": "/media/bungkus/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/bungkus/p4.jpg",
-     "sm": "/shazwanportfolio/media/bungkus/p4-s.jpg"
+     "src": "/media/bungkus/p4.jpg",
+     "sm": "/media/bungkus/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/bungkus/p1.jpg",
-   "coverS": "/shazwanportfolio/media/bungkus/p1-s.jpg",
-   "film": "/shazwanportfolio/media/bungkus/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/bungkus/film.jpg",
-   "dcover": "/shazwanportfolio/media/bungkus/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/bungkus/d1-s.jpg",
-   "dfilm": "/shazwanportfolio/media/bungkus/dfilm.mp4",
-   "dfilmPoster": "/shazwanportfolio/media/bungkus/dfilm.jpg"
+   "cover": "/media/bungkus/p1.jpg",
+   "coverS": "/media/bungkus/p1-s.jpg",
+   "film": "/media/bungkus/film.mp4",
+   "filmPoster": "/media/bungkus/film.jpg",
+   "dcover": "/media/bungkus/d1.jpg",
+   "dcoverS": "/media/bungkus/d1-s.jpg",
+   "dfilm": "/media/bungkus/dfilm.mp4",
+   "dfilmPoster": "/media/bungkus/dfilm.jpg"
   },
   {
    "slug": "niners",
@@ -218,41 +218,41 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/niners/p1.jpg",
-     "sm": "/shazwanportfolio/media/niners/p1-s.jpg"
+     "src": "/media/niners/p1.jpg",
+     "sm": "/media/niners/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/niners/film.mp4",
-     "poster": "/shazwanportfolio/media/niners/film.jpg"
+     "src": "/media/niners/film.mp4",
+     "poster": "/media/niners/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/niners/p2.jpg",
-     "sm": "/shazwanportfolio/media/niners/p2-s.jpg"
+     "src": "/media/niners/p2.jpg",
+     "sm": "/media/niners/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/niners/p3.jpg",
-     "sm": "/shazwanportfolio/media/niners/p3-s.jpg"
+     "src": "/media/niners/p3.jpg",
+     "sm": "/media/niners/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/niners/p4.jpg",
-     "sm": "/shazwanportfolio/media/niners/p4-s.jpg"
+     "src": "/media/niners/p4.jpg",
+     "sm": "/media/niners/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/niners/p1.jpg",
-   "coverS": "/shazwanportfolio/media/niners/p1-s.jpg",
-   "film": "/shazwanportfolio/media/niners/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/niners/film.jpg",
-   "dcover": "/shazwanportfolio/media/niners/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/niners/d1-s.jpg",
-   "dfilm": "/shazwanportfolio/media/niners/dfilm.mp4",
-   "dfilmPoster": "/shazwanportfolio/media/niners/dfilm.jpg"
+   "cover": "/media/niners/p1.jpg",
+   "coverS": "/media/niners/p1-s.jpg",
+   "film": "/media/niners/film.mp4",
+   "filmPoster": "/media/niners/film.jpg",
+   "dcover": "/media/niners/d1.jpg",
+   "dcoverS": "/media/niners/d1-s.jpg",
+   "dfilm": "/media/niners/dfilm.mp4",
+   "dfilmPoster": "/media/niners/dfilm.jpg"
   },
   {
    "slug": "motosaka",
@@ -282,41 +282,41 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/motosaka/p1.jpg",
-     "sm": "/shazwanportfolio/media/motosaka/p1-s.jpg"
+     "src": "/media/motosaka/p1.jpg",
+     "sm": "/media/motosaka/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/motosaka/film.mp4",
-     "poster": "/shazwanportfolio/media/motosaka/film.jpg"
+     "src": "/media/motosaka/film.mp4",
+     "poster": "/media/motosaka/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/motosaka/p2.jpg",
-     "sm": "/shazwanportfolio/media/motosaka/p2-s.jpg"
+     "src": "/media/motosaka/p2.jpg",
+     "sm": "/media/motosaka/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/motosaka/p3.jpg",
-     "sm": "/shazwanportfolio/media/motosaka/p3-s.jpg"
+     "src": "/media/motosaka/p3.jpg",
+     "sm": "/media/motosaka/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/motosaka/p4.jpg",
-     "sm": "/shazwanportfolio/media/motosaka/p4-s.jpg"
+     "src": "/media/motosaka/p4.jpg",
+     "sm": "/media/motosaka/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/motosaka/p1.jpg",
-   "coverS": "/shazwanportfolio/media/motosaka/p1-s.jpg",
-   "film": "/shazwanportfolio/media/motosaka/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/motosaka/film.jpg",
-   "dcover": "/shazwanportfolio/media/motosaka/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/motosaka/d1-s.jpg",
-   "dfilm": "/shazwanportfolio/media/motosaka/dfilm.mp4",
-   "dfilmPoster": "/shazwanportfolio/media/motosaka/dfilm.jpg"
+   "cover": "/media/motosaka/p1.jpg",
+   "coverS": "/media/motosaka/p1-s.jpg",
+   "film": "/media/motosaka/film.mp4",
+   "filmPoster": "/media/motosaka/film.jpg",
+   "dcover": "/media/motosaka/d1.jpg",
+   "dcoverS": "/media/motosaka/d1-s.jpg",
+   "dfilm": "/media/motosaka/dfilm.mp4",
+   "dfilmPoster": "/media/motosaka/dfilm.jpg"
   },
   {
    "slug": "nelfar",
@@ -346,41 +346,41 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/nelfar/p1.jpg",
-     "sm": "/shazwanportfolio/media/nelfar/p1-s.jpg"
+     "src": "/media/nelfar/p1.jpg",
+     "sm": "/media/nelfar/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/nelfar/film.mp4",
-     "poster": "/shazwanportfolio/media/nelfar/film.jpg"
+     "src": "/media/nelfar/film.mp4",
+     "poster": "/media/nelfar/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/nelfar/p2.jpg",
-     "sm": "/shazwanportfolio/media/nelfar/p2-s.jpg"
+     "src": "/media/nelfar/p2.jpg",
+     "sm": "/media/nelfar/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/nelfar/p3.jpg",
-     "sm": "/shazwanportfolio/media/nelfar/p3-s.jpg"
+     "src": "/media/nelfar/p3.jpg",
+     "sm": "/media/nelfar/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/nelfar/p4.jpg",
-     "sm": "/shazwanportfolio/media/nelfar/p4-s.jpg"
+     "src": "/media/nelfar/p4.jpg",
+     "sm": "/media/nelfar/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/nelfar/p1.jpg",
-   "coverS": "/shazwanportfolio/media/nelfar/p1-s.jpg",
-   "film": "/shazwanportfolio/media/nelfar/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/nelfar/film.jpg",
-   "dcover": "/shazwanportfolio/media/nelfar/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/nelfar/d1-s.jpg",
-   "dfilm": "/shazwanportfolio/media/nelfar/dfilm.mp4",
-   "dfilmPoster": "/shazwanportfolio/media/nelfar/dfilm.jpg"
+   "cover": "/media/nelfar/p1.jpg",
+   "coverS": "/media/nelfar/p1-s.jpg",
+   "film": "/media/nelfar/film.mp4",
+   "filmPoster": "/media/nelfar/film.jpg",
+   "dcover": "/media/nelfar/d1.jpg",
+   "dcoverS": "/media/nelfar/d1-s.jpg",
+   "dfilm": "/media/nelfar/dfilm.mp4",
+   "dfilmPoster": "/media/nelfar/dfilm.jpg"
   },
   {
    "slug": "weekend-crumbs",
@@ -408,39 +408,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/weekend-crumbs/p1.jpg",
-     "sm": "/shazwanportfolio/media/weekend-crumbs/p1-s.jpg"
+     "src": "/media/weekend-crumbs/p1.jpg",
+     "sm": "/media/weekend-crumbs/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/weekend-crumbs/film.mp4",
-     "poster": "/shazwanportfolio/media/weekend-crumbs/film.jpg"
+     "src": "/media/weekend-crumbs/film.mp4",
+     "poster": "/media/weekend-crumbs/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/weekend-crumbs/p2.jpg",
-     "sm": "/shazwanportfolio/media/weekend-crumbs/p2-s.jpg"
+     "src": "/media/weekend-crumbs/p2.jpg",
+     "sm": "/media/weekend-crumbs/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/weekend-crumbs/p3.jpg",
-     "sm": "/shazwanportfolio/media/weekend-crumbs/p3-s.jpg"
+     "src": "/media/weekend-crumbs/p3.jpg",
+     "sm": "/media/weekend-crumbs/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/weekend-crumbs/p4.jpg",
-     "sm": "/shazwanportfolio/media/weekend-crumbs/p4-s.jpg"
+     "src": "/media/weekend-crumbs/p4.jpg",
+     "sm": "/media/weekend-crumbs/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/weekend-crumbs/p1.jpg",
-   "coverS": "/shazwanportfolio/media/weekend-crumbs/p1-s.jpg",
-   "film": "/shazwanportfolio/media/weekend-crumbs/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/weekend-crumbs/film.jpg",
-   "dcover": "/shazwanportfolio/media/weekend-crumbs/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/weekend-crumbs/d1-s.jpg",
+   "cover": "/media/weekend-crumbs/p1.jpg",
+   "coverS": "/media/weekend-crumbs/p1-s.jpg",
+   "film": "/media/weekend-crumbs/film.mp4",
+   "filmPoster": "/media/weekend-crumbs/film.jpg",
+   "dcover": "/media/weekend-crumbs/d1.jpg",
+   "dcoverS": "/media/weekend-crumbs/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -470,39 +470,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/dins/p1.jpg",
-     "sm": "/shazwanportfolio/media/dins/p1-s.jpg"
+     "src": "/media/dins/p1.jpg",
+     "sm": "/media/dins/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/dins/film.mp4",
-     "poster": "/shazwanportfolio/media/dins/film.jpg"
+     "src": "/media/dins/film.mp4",
+     "poster": "/media/dins/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/dins/p2.jpg",
-     "sm": "/shazwanportfolio/media/dins/p2-s.jpg"
+     "src": "/media/dins/p2.jpg",
+     "sm": "/media/dins/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/dins/p3.jpg",
-     "sm": "/shazwanportfolio/media/dins/p3-s.jpg"
+     "src": "/media/dins/p3.jpg",
+     "sm": "/media/dins/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/dins/p4.jpg",
-     "sm": "/shazwanportfolio/media/dins/p4-s.jpg"
+     "src": "/media/dins/p4.jpg",
+     "sm": "/media/dins/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/dins/p1.jpg",
-   "coverS": "/shazwanportfolio/media/dins/p1-s.jpg",
-   "film": "/shazwanportfolio/media/dins/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/dins/film.jpg",
-   "dcover": "/shazwanportfolio/media/dins/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/dins/d1-s.jpg",
+   "cover": "/media/dins/p1.jpg",
+   "coverS": "/media/dins/p1-s.jpg",
+   "film": "/media/dins/film.mp4",
+   "filmPoster": "/media/dins/film.jpg",
+   "dcover": "/media/dins/d1.jpg",
+   "dcoverS": "/media/dins/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -532,39 +532,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/half-past-nine/p1.jpg",
-     "sm": "/shazwanportfolio/media/half-past-nine/p1-s.jpg"
+     "src": "/media/half-past-nine/p1.jpg",
+     "sm": "/media/half-past-nine/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/half-past-nine/film.mp4",
-     "poster": "/shazwanportfolio/media/half-past-nine/film.jpg"
+     "src": "/media/half-past-nine/film.mp4",
+     "poster": "/media/half-past-nine/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/half-past-nine/p2.jpg",
-     "sm": "/shazwanportfolio/media/half-past-nine/p2-s.jpg"
+     "src": "/media/half-past-nine/p2.jpg",
+     "sm": "/media/half-past-nine/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/half-past-nine/p3.jpg",
-     "sm": "/shazwanportfolio/media/half-past-nine/p3-s.jpg"
+     "src": "/media/half-past-nine/p3.jpg",
+     "sm": "/media/half-past-nine/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/half-past-nine/p4.jpg",
-     "sm": "/shazwanportfolio/media/half-past-nine/p4-s.jpg"
+     "src": "/media/half-past-nine/p4.jpg",
+     "sm": "/media/half-past-nine/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/half-past-nine/p1.jpg",
-   "coverS": "/shazwanportfolio/media/half-past-nine/p1-s.jpg",
-   "film": "/shazwanportfolio/media/half-past-nine/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/half-past-nine/film.jpg",
-   "dcover": "/shazwanportfolio/media/half-past-nine/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/half-past-nine/d1-s.jpg",
+   "cover": "/media/half-past-nine/p1.jpg",
+   "coverS": "/media/half-past-nine/p1-s.jpg",
+   "film": "/media/half-past-nine/film.mp4",
+   "filmPoster": "/media/half-past-nine/film.jpg",
+   "dcover": "/media/half-past-nine/d1.jpg",
+   "dcoverS": "/media/half-past-nine/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -594,39 +594,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/fluffed/p1.jpg",
-     "sm": "/shazwanportfolio/media/fluffed/p1-s.jpg"
+     "src": "/media/fluffed/p1.jpg",
+     "sm": "/media/fluffed/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/fluffed/film.mp4",
-     "poster": "/shazwanportfolio/media/fluffed/film.jpg"
+     "src": "/media/fluffed/film.mp4",
+     "poster": "/media/fluffed/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/fluffed/p2.jpg",
-     "sm": "/shazwanportfolio/media/fluffed/p2-s.jpg"
+     "src": "/media/fluffed/p2.jpg",
+     "sm": "/media/fluffed/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/fluffed/p3.jpg",
-     "sm": "/shazwanportfolio/media/fluffed/p3-s.jpg"
+     "src": "/media/fluffed/p3.jpg",
+     "sm": "/media/fluffed/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/fluffed/p4.jpg",
-     "sm": "/shazwanportfolio/media/fluffed/p4-s.jpg"
+     "src": "/media/fluffed/p4.jpg",
+     "sm": "/media/fluffed/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/fluffed/p1.jpg",
-   "coverS": "/shazwanportfolio/media/fluffed/p1-s.jpg",
-   "film": "/shazwanportfolio/media/fluffed/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/fluffed/film.jpg",
-   "dcover": "/shazwanportfolio/media/fluffed/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/fluffed/d1-s.jpg",
+   "cover": "/media/fluffed/p1.jpg",
+   "coverS": "/media/fluffed/p1-s.jpg",
+   "film": "/media/fluffed/film.mp4",
+   "filmPoster": "/media/fluffed/film.jpg",
+   "dcover": "/media/fluffed/d1.jpg",
+   "dcoverS": "/media/fluffed/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -656,39 +656,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/embun/p1.jpg",
-     "sm": "/shazwanportfolio/media/embun/p1-s.jpg"
+     "src": "/media/embun/p1.jpg",
+     "sm": "/media/embun/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/embun/film.mp4",
-     "poster": "/shazwanportfolio/media/embun/film.jpg"
+     "src": "/media/embun/film.mp4",
+     "poster": "/media/embun/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/embun/p2.jpg",
-     "sm": "/shazwanportfolio/media/embun/p2-s.jpg"
+     "src": "/media/embun/p2.jpg",
+     "sm": "/media/embun/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/embun/p3.jpg",
-     "sm": "/shazwanportfolio/media/embun/p3-s.jpg"
+     "src": "/media/embun/p3.jpg",
+     "sm": "/media/embun/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/embun/p4.jpg",
-     "sm": "/shazwanportfolio/media/embun/p4-s.jpg"
+     "src": "/media/embun/p4.jpg",
+     "sm": "/media/embun/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/embun/p1.jpg",
-   "coverS": "/shazwanportfolio/media/embun/p1-s.jpg",
-   "film": "/shazwanportfolio/media/embun/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/embun/film.jpg",
-   "dcover": "/shazwanportfolio/media/embun/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/embun/d1-s.jpg",
+   "cover": "/media/embun/p1.jpg",
+   "coverS": "/media/embun/p1-s.jpg",
+   "film": "/media/embun/film.mp4",
+   "filmPoster": "/media/embun/film.jpg",
+   "dcover": "/media/embun/d1.jpg",
+   "dcoverS": "/media/embun/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -718,39 +718,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/tatzmy/p1.jpg",
-     "sm": "/shazwanportfolio/media/tatzmy/p1-s.jpg"
+     "src": "/media/tatzmy/p1.jpg",
+     "sm": "/media/tatzmy/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/tatzmy/film.mp4",
-     "poster": "/shazwanportfolio/media/tatzmy/film.jpg"
+     "src": "/media/tatzmy/film.mp4",
+     "poster": "/media/tatzmy/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/tatzmy/p2.jpg",
-     "sm": "/shazwanportfolio/media/tatzmy/p2-s.jpg"
+     "src": "/media/tatzmy/p2.jpg",
+     "sm": "/media/tatzmy/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/tatzmy/p3.jpg",
-     "sm": "/shazwanportfolio/media/tatzmy/p3-s.jpg"
+     "src": "/media/tatzmy/p3.jpg",
+     "sm": "/media/tatzmy/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/tatzmy/p4.jpg",
-     "sm": "/shazwanportfolio/media/tatzmy/p4-s.jpg"
+     "src": "/media/tatzmy/p4.jpg",
+     "sm": "/media/tatzmy/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/tatzmy/p1.jpg",
-   "coverS": "/shazwanportfolio/media/tatzmy/p1-s.jpg",
-   "film": "/shazwanportfolio/media/tatzmy/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/tatzmy/film.jpg",
-   "dcover": "/shazwanportfolio/media/tatzmy/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/tatzmy/d1-s.jpg",
+   "cover": "/media/tatzmy/p1.jpg",
+   "coverS": "/media/tatzmy/p1-s.jpg",
+   "film": "/media/tatzmy/film.mp4",
+   "filmPoster": "/media/tatzmy/film.jpg",
+   "dcover": "/media/tatzmy/d1.jpg",
+   "dcoverS": "/media/tatzmy/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -780,39 +780,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/chup/p1.jpg",
-     "sm": "/shazwanportfolio/media/chup/p1-s.jpg"
+     "src": "/media/chup/p1.jpg",
+     "sm": "/media/chup/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/chup/film.mp4",
-     "poster": "/shazwanportfolio/media/chup/film.jpg"
+     "src": "/media/chup/film.mp4",
+     "poster": "/media/chup/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/chup/p2.jpg",
-     "sm": "/shazwanportfolio/media/chup/p2-s.jpg"
+     "src": "/media/chup/p2.jpg",
+     "sm": "/media/chup/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/chup/p3.jpg",
-     "sm": "/shazwanportfolio/media/chup/p3-s.jpg"
+     "src": "/media/chup/p3.jpg",
+     "sm": "/media/chup/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/chup/p4.jpg",
-     "sm": "/shazwanportfolio/media/chup/p4-s.jpg"
+     "src": "/media/chup/p4.jpg",
+     "sm": "/media/chup/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/chup/p1.jpg",
-   "coverS": "/shazwanportfolio/media/chup/p1-s.jpg",
-   "film": "/shazwanportfolio/media/chup/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/chup/film.jpg",
-   "dcover": "/shazwanportfolio/media/chup/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/chup/d1-s.jpg",
+   "cover": "/media/chup/p1.jpg",
+   "coverS": "/media/chup/p1-s.jpg",
+   "film": "/media/chup/film.mp4",
+   "filmPoster": "/media/chup/film.jpg",
+   "dcover": "/media/chup/d1.jpg",
+   "dcoverS": "/media/chup/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -842,39 +842,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/imagify/p1.jpg",
-     "sm": "/shazwanportfolio/media/imagify/p1-s.jpg"
+     "src": "/media/imagify/p1.jpg",
+     "sm": "/media/imagify/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/imagify/film.mp4",
-     "poster": "/shazwanportfolio/media/imagify/film.jpg"
+     "src": "/media/imagify/film.mp4",
+     "poster": "/media/imagify/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/imagify/p2.jpg",
-     "sm": "/shazwanportfolio/media/imagify/p2-s.jpg"
+     "src": "/media/imagify/p2.jpg",
+     "sm": "/media/imagify/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/imagify/p3.jpg",
-     "sm": "/shazwanportfolio/media/imagify/p3-s.jpg"
+     "src": "/media/imagify/p3.jpg",
+     "sm": "/media/imagify/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/imagify/p4.jpg",
-     "sm": "/shazwanportfolio/media/imagify/p4-s.jpg"
+     "src": "/media/imagify/p4.jpg",
+     "sm": "/media/imagify/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/imagify/p1.jpg",
-   "coverS": "/shazwanportfolio/media/imagify/p1-s.jpg",
-   "film": "/shazwanportfolio/media/imagify/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/imagify/film.jpg",
-   "dcover": "/shazwanportfolio/media/imagify/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/imagify/d1-s.jpg",
+   "cover": "/media/imagify/p1.jpg",
+   "coverS": "/media/imagify/p1-s.jpg",
+   "film": "/media/imagify/film.mp4",
+   "filmPoster": "/media/imagify/film.jpg",
+   "dcover": "/media/imagify/d1.jpg",
+   "dcoverS": "/media/imagify/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -904,39 +904,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/seri-ampuan/p1.jpg",
-     "sm": "/shazwanportfolio/media/seri-ampuan/p1-s.jpg"
+     "src": "/media/seri-ampuan/p1.jpg",
+     "sm": "/media/seri-ampuan/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/seri-ampuan/film.mp4",
-     "poster": "/shazwanportfolio/media/seri-ampuan/film.jpg"
+     "src": "/media/seri-ampuan/film.mp4",
+     "poster": "/media/seri-ampuan/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/seri-ampuan/p2.jpg",
-     "sm": "/shazwanportfolio/media/seri-ampuan/p2-s.jpg"
+     "src": "/media/seri-ampuan/p2.jpg",
+     "sm": "/media/seri-ampuan/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/seri-ampuan/p3.jpg",
-     "sm": "/shazwanportfolio/media/seri-ampuan/p3-s.jpg"
+     "src": "/media/seri-ampuan/p3.jpg",
+     "sm": "/media/seri-ampuan/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/seri-ampuan/p4.jpg",
-     "sm": "/shazwanportfolio/media/seri-ampuan/p4-s.jpg"
+     "src": "/media/seri-ampuan/p4.jpg",
+     "sm": "/media/seri-ampuan/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/seri-ampuan/p1.jpg",
-   "coverS": "/shazwanportfolio/media/seri-ampuan/p1-s.jpg",
-   "film": "/shazwanportfolio/media/seri-ampuan/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/seri-ampuan/film.jpg",
-   "dcover": "/shazwanportfolio/media/seri-ampuan/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/seri-ampuan/d1-s.jpg",
+   "cover": "/media/seri-ampuan/p1.jpg",
+   "coverS": "/media/seri-ampuan/p1-s.jpg",
+   "film": "/media/seri-ampuan/film.mp4",
+   "filmPoster": "/media/seri-ampuan/film.jpg",
+   "dcover": "/media/seri-ampuan/d1.jpg",
+   "dcoverS": "/media/seri-ampuan/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -966,39 +966,39 @@ window.SITE = {
    "slides": [
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/meranti-works/p1.jpg",
-     "sm": "/shazwanportfolio/media/meranti-works/p1-s.jpg"
+     "src": "/media/meranti-works/p1.jpg",
+     "sm": "/media/meranti-works/p1-s.jpg"
     },
     {
      "k": "text"
     },
     {
      "k": "video",
-     "src": "/shazwanportfolio/media/meranti-works/film.mp4",
-     "poster": "/shazwanportfolio/media/meranti-works/film.jpg"
+     "src": "/media/meranti-works/film.mp4",
+     "poster": "/media/meranti-works/film.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/meranti-works/p2.jpg",
-     "sm": "/shazwanportfolio/media/meranti-works/p2-s.jpg"
+     "src": "/media/meranti-works/p2.jpg",
+     "sm": "/media/meranti-works/p2-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/meranti-works/p3.jpg",
-     "sm": "/shazwanportfolio/media/meranti-works/p3-s.jpg"
+     "src": "/media/meranti-works/p3.jpg",
+     "sm": "/media/meranti-works/p3-s.jpg"
     },
     {
      "k": "img",
-     "src": "/shazwanportfolio/media/meranti-works/p4.jpg",
-     "sm": "/shazwanportfolio/media/meranti-works/p4-s.jpg"
+     "src": "/media/meranti-works/p4.jpg",
+     "sm": "/media/meranti-works/p4-s.jpg"
     }
    ],
-   "cover": "/shazwanportfolio/media/meranti-works/p1.jpg",
-   "coverS": "/shazwanportfolio/media/meranti-works/p1-s.jpg",
-   "film": "/shazwanportfolio/media/meranti-works/film.mp4",
-   "filmPoster": "/shazwanportfolio/media/meranti-works/film.jpg",
-   "dcover": "/shazwanportfolio/media/meranti-works/d1.jpg",
-   "dcoverS": "/shazwanportfolio/media/meranti-works/d1-s.jpg",
+   "cover": "/media/meranti-works/p1.jpg",
+   "coverS": "/media/meranti-works/p1-s.jpg",
+   "film": "/media/meranti-works/film.mp4",
+   "filmPoster": "/media/meranti-works/film.jpg",
+   "dcover": "/media/meranti-works/d1.jpg",
+   "dcoverS": "/media/meranti-works/d1-s.jpg",
    "dfilm": "",
    "dfilmPoster": ""
   },
@@ -1011,7 +1011,7 @@ window.SITE = {
    "l": "A",
    "year": "2026",
    "ind": "",
-   "url": "/shazwanportfolio/lab/#grid",
+   "url": "/lab/#grid",
    "case": false,
    "tags": [
     "Code",
@@ -1053,7 +1053,7 @@ window.SITE = {
    "l": "A",
    "year": "2026",
    "ind": "",
-   "url": "/shazwanportfolio/lab/#line-type",
+   "url": "/lab/#line-type",
    "case": false,
    "tags": [
     "Code",
@@ -1095,7 +1095,7 @@ window.SITE = {
    "l": "A",
    "year": "2026",
    "ind": "",
-   "url": "/shazwanportfolio/lab/#ascii",
+   "url": "/lab/#ascii",
    "case": false,
    "tags": [
     "Code",
@@ -1137,7 +1137,7 @@ window.SITE = {
    "l": "A",
    "year": "2026",
    "ind": "",
-   "url": "/shazwanportfolio/lab/#murmuration",
+   "url": "/lab/#murmuration",
    "case": false,
    "tags": [
     "Code",
@@ -1179,7 +1179,7 @@ window.SITE = {
    "l": "A",
    "year": "2026",
    "ind": "",
-   "url": "/shazwanportfolio/lab/#particles",
+   "url": "/lab/#particles",
    "case": false,
    "tags": [
     "Code",
@@ -1221,7 +1221,7 @@ window.SITE = {
    "l": "A",
    "year": "2026",
    "ind": "",
-   "url": "/shazwanportfolio/lab/#click-particles",
+   "url": "/lab/#click-particles",
    "case": false,
    "tags": [
     "Code",
@@ -1263,7 +1263,7 @@ window.SITE = {
    "l": "A",
    "year": "2026",
    "ind": "",
-   "url": "/shazwanportfolio/lab/#draw",
+   "url": "/lab/#draw",
    "case": false,
    "tags": [
     "Code",
@@ -1331,16 +1331,16 @@ window.SITE = {
     {
      "c": "media",
      "size": "12",
-     "src": "/shazwanportfolio/media/aksb/dfilm.mp4",
+     "src": "/media/aksb/dfilm.mp4",
      "r": "16:10",
      "video": true,
-     "poster": "/shazwanportfolio/media/aksb/dfilm.jpg",
+     "poster": "/media/aksb/dfilm.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/aksb/d2.jpg",
+     "src": "/media/aksb/d2.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1349,7 +1349,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/aksb/d3.jpg",
+     "src": "/media/aksb/d3.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1364,7 +1364,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/aksb/p1.jpg",
+     "src": "/media/aksb/p1.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1373,7 +1373,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/aksb/p2.jpg",
+     "src": "/media/aksb/p2.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1382,7 +1382,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/aksb/p3.jpg",
+     "src": "/media/aksb/p3.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1391,7 +1391,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/aksb/p4.jpg",
+     "src": "/media/aksb/p4.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1406,9 +1406,9 @@ window.SITE = {
      "c": "slides",
      "size": "12",
      "src": [
-      "/shazwanportfolio/media/aksb/d4.jpg",
-      "/shazwanportfolio/media/aksb/d5.jpg",
-      "/shazwanportfolio/media/aksb/d1.jpg"
+      "/media/aksb/d4.jpg",
+      "/media/aksb/d5.jpg",
+      "/media/aksb/d1.jpg"
      ],
      "r": "16:10"
     },
@@ -1421,27 +1421,27 @@ window.SITE = {
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/aksb/film.mp4",
+     "src": "/media/aksb/film.mp4",
      "r": "9:16",
      "video": true,
-     "poster": "/shazwanportfolio/media/aksb/film.jpg",
+     "poster": "/media/aksb/film.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/aksb/p2.jpg",
+     "src": "/media/aksb/p2.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
      "ok": true
     }
    ],
-   "hero": "/shazwanportfolio/media/aksb/dfilm.mp4",
+   "hero": "/media/aksb/dfilm.mp4",
    "heroVideo": true,
-   "heroPoster": "/shazwanportfolio/media/aksb/dfilm.jpg",
-   "heroPhone": "/shazwanportfolio/media/aksb/film.mp4",
-   "heroPhonePoster": "/shazwanportfolio/media/aksb/film.jpg",
+   "heroPoster": "/media/aksb/dfilm.jpg",
+   "heroPhone": "/media/aksb/film.mp4",
+   "heroPhonePoster": "/media/aksb/film.jpg",
    "bgTop": "",
    "bgPage": ""
   },
@@ -1478,16 +1478,16 @@ window.SITE = {
     {
      "c": "media",
      "size": "12",
-     "src": "/shazwanportfolio/media/bungkus/dfilm.mp4",
+     "src": "/media/bungkus/dfilm.mp4",
      "r": "16:10",
      "video": true,
-     "poster": "/shazwanportfolio/media/bungkus/dfilm.jpg",
+     "poster": "/media/bungkus/dfilm.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/bungkus/d2.jpg",
+     "src": "/media/bungkus/d2.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1496,7 +1496,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/bungkus/d3.jpg",
+     "src": "/media/bungkus/d3.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1511,7 +1511,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/bungkus/p1.jpg",
+     "src": "/media/bungkus/p1.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1520,7 +1520,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/bungkus/p2.jpg",
+     "src": "/media/bungkus/p2.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1529,7 +1529,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/bungkus/p3.jpg",
+     "src": "/media/bungkus/p3.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1538,7 +1538,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/bungkus/p4.jpg",
+     "src": "/media/bungkus/p4.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1553,36 +1553,36 @@ window.SITE = {
      "c": "slides",
      "size": "12",
      "src": [
-      "/shazwanportfolio/media/bungkus/d4.jpg",
-      "/shazwanportfolio/media/bungkus/d5.jpg",
-      "/shazwanportfolio/media/bungkus/d1.jpg"
+      "/media/bungkus/d4.jpg",
+      "/media/bungkus/d5.jpg",
+      "/media/bungkus/d1.jpg"
      ],
      "r": "16:10"
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/bungkus/film.mp4",
+     "src": "/media/bungkus/film.mp4",
      "r": "9:16",
      "video": true,
-     "poster": "/shazwanportfolio/media/bungkus/film.jpg",
+     "poster": "/media/bungkus/film.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/bungkus/p3.jpg",
+     "src": "/media/bungkus/p3.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
      "ok": true
     }
    ],
-   "hero": "/shazwanportfolio/media/bungkus/dfilm.mp4",
+   "hero": "/media/bungkus/dfilm.mp4",
    "heroVideo": true,
-   "heroPoster": "/shazwanportfolio/media/bungkus/dfilm.jpg",
-   "heroPhone": "/shazwanportfolio/media/bungkus/film.mp4",
-   "heroPhonePoster": "/shazwanportfolio/media/bungkus/film.jpg",
+   "heroPoster": "/media/bungkus/dfilm.jpg",
+   "heroPhone": "/media/bungkus/film.mp4",
+   "heroPhonePoster": "/media/bungkus/film.jpg",
    "bgTop": "",
    "bgPage": ""
   },
@@ -1619,16 +1619,16 @@ window.SITE = {
     {
      "c": "media",
      "size": "12",
-     "src": "/shazwanportfolio/media/niners/dfilm.mp4",
+     "src": "/media/niners/dfilm.mp4",
      "r": "16:10",
      "video": true,
-     "poster": "/shazwanportfolio/media/niners/dfilm.jpg",
+     "poster": "/media/niners/dfilm.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/niners/d2.jpg",
+     "src": "/media/niners/d2.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1637,7 +1637,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/niners/d3.jpg",
+     "src": "/media/niners/d3.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1652,7 +1652,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/niners/p1.jpg",
+     "src": "/media/niners/p1.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1661,7 +1661,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/niners/p2.jpg",
+     "src": "/media/niners/p2.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1670,7 +1670,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/niners/p3.jpg",
+     "src": "/media/niners/p3.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1679,7 +1679,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/niners/p4.jpg",
+     "src": "/media/niners/p4.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1694,36 +1694,36 @@ window.SITE = {
      "c": "slides",
      "size": "12",
      "src": [
-      "/shazwanportfolio/media/niners/d4.jpg",
-      "/shazwanportfolio/media/niners/d5.jpg",
-      "/shazwanportfolio/media/niners/d1.jpg"
+      "/media/niners/d4.jpg",
+      "/media/niners/d5.jpg",
+      "/media/niners/d1.jpg"
      ],
      "r": "16:10"
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/niners/film.mp4",
+     "src": "/media/niners/film.mp4",
      "r": "9:16",
      "video": true,
-     "poster": "/shazwanportfolio/media/niners/film.jpg",
+     "poster": "/media/niners/film.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/niners/p4.jpg",
+     "src": "/media/niners/p4.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
      "ok": true
     }
    ],
-   "hero": "/shazwanportfolio/media/niners/dfilm.mp4",
+   "hero": "/media/niners/dfilm.mp4",
    "heroVideo": true,
-   "heroPoster": "/shazwanportfolio/media/niners/dfilm.jpg",
-   "heroPhone": "/shazwanportfolio/media/niners/film.mp4",
-   "heroPhonePoster": "/shazwanportfolio/media/niners/film.jpg",
+   "heroPoster": "/media/niners/dfilm.jpg",
+   "heroPhone": "/media/niners/film.mp4",
+   "heroPhonePoster": "/media/niners/film.jpg",
    "bgTop": "",
    "bgPage": ""
   },
@@ -1760,16 +1760,16 @@ window.SITE = {
     {
      "c": "media",
      "size": "12",
-     "src": "/shazwanportfolio/media/motosaka/dfilm.mp4",
+     "src": "/media/motosaka/dfilm.mp4",
      "r": "16:10",
      "video": true,
-     "poster": "/shazwanportfolio/media/motosaka/dfilm.jpg",
+     "poster": "/media/motosaka/dfilm.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/motosaka/d2.jpg",
+     "src": "/media/motosaka/d2.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1778,7 +1778,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/motosaka/d3.jpg",
+     "src": "/media/motosaka/d3.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1793,7 +1793,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/motosaka/p1.jpg",
+     "src": "/media/motosaka/p1.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1802,7 +1802,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/motosaka/p2.jpg",
+     "src": "/media/motosaka/p2.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1811,7 +1811,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/motosaka/p3.jpg",
+     "src": "/media/motosaka/p3.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1820,7 +1820,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/motosaka/p4.jpg",
+     "src": "/media/motosaka/p4.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1835,36 +1835,36 @@ window.SITE = {
      "c": "slides",
      "size": "12",
      "src": [
-      "/shazwanportfolio/media/motosaka/d4.jpg",
-      "/shazwanportfolio/media/motosaka/d5.jpg",
-      "/shazwanportfolio/media/motosaka/d1.jpg"
+      "/media/motosaka/d4.jpg",
+      "/media/motosaka/d5.jpg",
+      "/media/motosaka/d1.jpg"
      ],
      "r": "16:10"
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/motosaka/film.mp4",
+     "src": "/media/motosaka/film.mp4",
      "r": "9:16",
      "video": true,
-     "poster": "/shazwanportfolio/media/motosaka/film.jpg",
+     "poster": "/media/motosaka/film.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/motosaka/p2.jpg",
+     "src": "/media/motosaka/p2.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
      "ok": true
     }
    ],
-   "hero": "/shazwanportfolio/media/motosaka/dfilm.mp4",
+   "hero": "/media/motosaka/dfilm.mp4",
    "heroVideo": true,
-   "heroPoster": "/shazwanportfolio/media/motosaka/dfilm.jpg",
-   "heroPhone": "/shazwanportfolio/media/motosaka/film.mp4",
-   "heroPhonePoster": "/shazwanportfolio/media/motosaka/film.jpg",
+   "heroPoster": "/media/motosaka/dfilm.jpg",
+   "heroPhone": "/media/motosaka/film.mp4",
+   "heroPhonePoster": "/media/motosaka/film.jpg",
    "bgTop": "",
    "bgPage": ""
   },
@@ -1901,16 +1901,16 @@ window.SITE = {
     {
      "c": "media",
      "size": "12",
-     "src": "/shazwanportfolio/media/nelfar/dfilm.mp4",
+     "src": "/media/nelfar/dfilm.mp4",
      "r": "16:10",
      "video": true,
-     "poster": "/shazwanportfolio/media/nelfar/dfilm.jpg",
+     "poster": "/media/nelfar/dfilm.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/nelfar/d2.jpg",
+     "src": "/media/nelfar/d2.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1919,7 +1919,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/nelfar/d3.jpg",
+     "src": "/media/nelfar/d3.jpg",
      "r": "16:10",
      "video": false,
      "poster": "",
@@ -1934,7 +1934,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/nelfar/p1.jpg",
+     "src": "/media/nelfar/p1.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1943,7 +1943,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/nelfar/p2.jpg",
+     "src": "/media/nelfar/p2.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1952,7 +1952,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/nelfar/p3.jpg",
+     "src": "/media/nelfar/p3.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1961,7 +1961,7 @@ window.SITE = {
     {
      "c": "media",
      "size": "3",
-     "src": "/shazwanportfolio/media/nelfar/p4.jpg",
+     "src": "/media/nelfar/p4.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
@@ -1976,36 +1976,36 @@ window.SITE = {
      "c": "slides",
      "size": "12",
      "src": [
-      "/shazwanportfolio/media/nelfar/d4.jpg",
-      "/shazwanportfolio/media/nelfar/d5.jpg",
-      "/shazwanportfolio/media/nelfar/d1.jpg"
+      "/media/nelfar/d4.jpg",
+      "/media/nelfar/d5.jpg",
+      "/media/nelfar/d1.jpg"
      ],
      "r": "16:10"
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/nelfar/film.mp4",
+     "src": "/media/nelfar/film.mp4",
      "r": "9:16",
      "video": true,
-     "poster": "/shazwanportfolio/media/nelfar/film.jpg",
+     "poster": "/media/nelfar/film.jpg",
      "ok": true
     },
     {
      "c": "media",
      "size": "6",
-     "src": "/shazwanportfolio/media/nelfar/p3.jpg",
+     "src": "/media/nelfar/p3.jpg",
      "r": "9:16",
      "video": false,
      "poster": "",
      "ok": true
     }
    ],
-   "hero": "/shazwanportfolio/media/nelfar/dfilm.mp4",
+   "hero": "/media/nelfar/dfilm.mp4",
    "heroVideo": true,
-   "heroPoster": "/shazwanportfolio/media/nelfar/dfilm.jpg",
-   "heroPhone": "/shazwanportfolio/media/nelfar/film.mp4",
-   "heroPhonePoster": "/shazwanportfolio/media/nelfar/film.jpg",
+   "heroPoster": "/media/nelfar/dfilm.jpg",
+   "heroPhone": "/media/nelfar/film.mp4",
+   "heroPhonePoster": "/media/nelfar/film.jpg",
    "bgTop": "",
    "bgPage": ""
   }

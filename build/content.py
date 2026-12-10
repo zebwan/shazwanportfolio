@@ -6,10 +6,9 @@
 # ============================================================
 
 import os
-# Where the site lives. Now: https://zebwan.github.io/shazwanportfolio/
-# Once the domain is connected: BASE = "/" and DOMAIN = "https://<the domain>", then rebuild and push.
-BASE = os.environ.get("SP_BASE", "/shazwanportfolio/")
-DOMAIN = os.environ.get("SP_DOMAIN", "https://zebwan.github.io")   # share links and the sitemap
+# Where the site lives: https://shazwanportfolio.my (GitHub Pages, custom domain; docs/CNAME holds the name)
+BASE = os.environ.get("SP_BASE", "/")
+DOMAIN = os.environ.get("SP_DOMAIN", "https://shazwanportfolio.my")   # share links and the sitemap
 
 EMAIL = "zebwan00@gmail.com"
 

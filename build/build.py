@@ -438,6 +438,9 @@ def main():
     write("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 148"><rect width="148" height="148" rx="28" fill="#252422"/>'
           '<g transform="translate(0 34)" fill="#EB5E28"><path d="M3 40a37 37 0 0 1 74 0Z"/><path d="M71 40a37 37 0 0 0 74 0Z"/></g></svg>\n')
     (SITE / ".nojekyll").write_text("")
+    host = re.sub(r"^https?://", "", C.DOMAIN).strip("/")
+    if B == "/" and "github.io" not in host:   # GitHub Pages custom domain
+        (SITE / "CNAME").write_text(host + "\n")
     print("built", len(pages) + 3, "pages, version", ver)
 
 
